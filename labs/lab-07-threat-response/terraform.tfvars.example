@@ -1,0 +1,4 @@
+create_guardduty_detector = true   # false se o GuardDuty já estiver ativo na região
+enable_securityhub        = true   # false se o Security Hub já estiver ativo
+response_action           = "isolate"
+# alert_email             = "voce@exemplo.com"
