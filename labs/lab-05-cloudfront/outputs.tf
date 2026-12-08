@@ -1,0 +1,11 @@
+output "distribution_id" {
+  value = aws_cloudfront_distribution.this.id
+}
+
+output "cloudfront_url" {
+  value = "https://${aws_cloudfront_distribution.this.domain_name}"
+}
+
+output "origin_alb_dns" {
+  value = data.aws_lb.origin.dns_name
+}
