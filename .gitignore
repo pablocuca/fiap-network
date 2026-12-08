@@ -1,0 +1,30 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Variáveis (podem conter IPs/emails) — manter apenas os exemplos
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Segredos / certificados / VPN
+*.pem
+*.key
+*.crt
+*.ovpn
+pki/
+
+# Artefatos gerados
+*.zip
+.DS_Store
+.build/
