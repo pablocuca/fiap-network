@@ -1,0 +1,6 @@
+rate_limit            = 100
+rate_limit_window_sec = 60
+# Para testar o bloqueio por IP, coloque seu IP público:
+blocked_ip_cidrs      = []
+blocked_countries     = []
+enable_managed_rules  = true
