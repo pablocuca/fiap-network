@@ -1,0 +1,2 @@
+monthly_limit_usd = 10
+alert_emails      = ["voce@exemplo.com"]
