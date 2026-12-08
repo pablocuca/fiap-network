@@ -1,0 +1,12 @@
+client_cidr_block     = "172.16.0.0/22"
+target_subnet_tier    = "private"
+associate_all_subnets = false
+split_tunnel          = true
+
+# Opção A (padrão): o Terraform gera os certificados e o .ovpn
+generate_certificates = true
+
+# Opção B: certificados gerados com easy-rsa e importados manualmente no ACM
+# generate_certificates       = false
+# server_certificate_arn      = "arn:aws:acm:us-east-1:111122223333:certificate/..."
+# client_root_certificate_arn = "arn:aws:acm:us-east-1:111122223333:certificate/..."
