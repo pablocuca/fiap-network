@@ -20,7 +20,7 @@ locals {
 
 resource "aws_wafv2_web_acl" "this" {
   name        = "FIAP-WEB-ACL"
-  description = "Web ACL do lab de WAF (FIAP)"
+  description = "Web ACL do lab de WAF - FIAP"
   scope       = "REGIONAL"
 
   default_action {
