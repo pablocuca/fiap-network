@@ -3,6 +3,8 @@
 *.tfstate
 *.tfstate.*
 *.tfplan
+tfplan
+.terraform.lock.hcl
 crash.log
 crash.*.log
 override.tf
